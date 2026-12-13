@@ -66,3 +66,4 @@ Yes. `ado update` refreshes installed packages, while the base ado-files shipped
 Stata and Stata Mp are trademarks of StataCorp LLC. This page is an independent quick-start guide and is not affiliated with, endorsed by, or sponsored by StataCorp. Refer to StataCorp documentation for official feature and licensing details.
 
 <!-- m:044adc2723 -->
+
